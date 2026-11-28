@@ -1,0 +1,16 @@
+*.0
+*.o
+*.obj
+*.lo
+*.slo
+*.pch
+*.gch
+*.tmp
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+**/12/
+**/*12*/
